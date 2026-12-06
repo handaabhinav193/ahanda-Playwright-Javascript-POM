@@ -1,0 +1,7 @@
+{
+  "cucumber.features": ["features/**/*.feature"],
+  "cucumber.glue": ["steps/**/*.js", "./hooks/**/*.js", "./fixtures/**/*.js"],
+   "editor.quickSuggestions": {
+        "strings": true
+    }
+}
